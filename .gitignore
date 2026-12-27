@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+*.log
+.DS_Store
+Thumbs.db
+_fallback_input/
+_fallback_output/
