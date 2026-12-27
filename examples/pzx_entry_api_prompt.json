@@ -1,0 +1,45 @@
+{
+  "prompt": {
+    "1": {
+      "class_type": "PZX_Entry",
+      "inputs": {
+        "params_json": "{\"prompt\": \"一个雨夜的车站，霓虹灯映在湿漉漉的地面上，电影感，中景\", \"negative\": \"低清晰度，文字水印，人物变形，多余手指\", \"seed\": 123456, \"width\": 1024, \"height\": 576, \"length\": 121, \"steps\": 20, \"cfg\": 1.0, \"denoise\": 1.0, \"images\": [\"examples/person.png\"], \"audios\": [], \"max_edge\": 1536, \"empty_policy\": \"灰图占位\"}",
+        "prompt": "",
+        "negative": "",
+        "seed": 0,
+        "width": 1024,
+        "height": 576,
+        "length": 121,
+        "steps": 20,
+        "cfg": 1.0,
+        "denoise": 1.0,
+        "max_edge": 0,
+        "empty_policy": "灰图占位",
+        "reload": true,
+        "image_0": "",
+        "image_1": "",
+        "image_2": "",
+        "image_3": "",
+        "image_4": "",
+        "image_5": "",
+        "image_6": "",
+        "image_7": "",
+        "image_8": "",
+        "audio_0": "",
+        "audio_1": "",
+        "audio_2": ""
+      }
+    },
+    "2": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "1",
+          9
+        ],
+        "filename_prefix": "pzx_entry_example"
+      }
+    }
+  },
+  "client_id": "pzx_example"
+}

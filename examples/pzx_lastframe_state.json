@@ -1,0 +1,15 @@
+{
+  "scene": "S01",
+  "shots": {
+    "01": {
+      "video": "C:/ComfyUI/output/shot_01.mp4",
+      "scene": "S01"
+    },
+    "02": {
+      "video": "C:/ComfyUI/output/shot_02.mp4",
+      "scene": "S01",
+      "target_w": 608,
+      "target_h": 1120
+    }
+  }
+}

@@ -26,6 +26,22 @@
 - **代码**：`pzx_lastframe/`
 - **详细说明**：`pzx_lastframe/README.md`
 
+## 示例
+
+`examples/` 目录提供最小可运行示例：
+
+- `examples/pzx_entry_params.json`：`params_json` 完整字段示例
+- `examples/pzx_entry_api_prompt.json`：可直接 POST 到 ComfyUI `/prompt` 的 API 请求体
+- `examples/pzx_lastframe_state.json`：跨镜头末帧状态文件示例
+- `examples/README.md`：手动接线与 API 提交步骤
+
+快速验证：
+
+1. 把 `pzx_entry` 放到 `ComfyUI/custom_nodes/` 并重启
+2. 在 ComfyUI 中新建 `PZ 万能入口（提交口）` 与 `SaveImage`
+3. 将 `PZX_Entry.image_0` 连接到 `SaveImage.images`
+4. 把 `examples/pzx_entry_params.json` 的内容粘贴到 `params_json`，Queue Prompt
+
 ## 安装
 
 把两个目录复制到 ComfyUI 的 `custom_nodes` 下：
